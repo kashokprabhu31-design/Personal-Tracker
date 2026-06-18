@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm list:*)",
+      "Bash(npm create:*)",
+      "Bash(npx create-vite@latest . --template react --yes)",
+      "Bash(npx:*)",
+      "Bash(npm install:*)",
+      "Bash(find /Users/karthikashok/karthik-dashboard/src -type f \\\\\\(-name *.tsx -o -name *.ts -o -name *.json \\\\\\))",
+      "Bash(curl -s \"https://miamioh.instructure.com/api/v1/courses/246093/assignments?per_page=10&order_by=due_at&bucket=future\" -H \"Authorization: Bearer 1053~6XchuvAWt2NB7FU2mX7AR86tfQRRMUWMwZrvc6Y9MvH2ABrTuw84LYVZcJAXEnQt\")",
+      "Bash(curl -s \"https://miamioh.instructure.com/api/v1/courses/246093/assignments?per_page=10&order_by=due_at\" -H \"Authorization: Bearer 1053~6XchuvAWt2NB7FU2mX7AR86tfQRRMUWMwZrvc6Y9MvH2ABrTuw84LYVZcJAXEnQt\")",
+      "Bash(curl -s \"https://miamioh.instructure.com/api/v1/courses/245474/assignments?per_page=20&order_by=due_at\" -H \"Authorization: Bearer 1053~6XchuvAWt2NB7FU2mX7AR86tfQRRMUWMwZrvc6Y9MvH2ABrTuw84LYVZcJAXEnQt\")",
+      "Bash(for id:*)",
+      "Bash(do echo:*)",
+      "Bash(__NEW_LINE_82c822820d63a2de__ curl:*)",
+      "Bash(python3 -c \"import sys,json; a=json.load\\(sys.stdin\\); [print\\(x.get\\(''''name''''\\)[:40], ''''|'''', x.get\\(''''due_at''''\\)\\) for x in a if x.get\\(''''due_at''''\\)]\")",
+      "Bash(curl -s http://localhost:5173)"
+    ]
+  }
+}
